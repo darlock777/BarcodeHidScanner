@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Escáner HID Bluetooth</string>
+    <string name="btn_connect">Conectar PC</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="btn_discoverable">Hacer visible</string>
+    <string name="btn_clear_history">Limpiar</string>
+    <string name="switch_send_enter">Enviar Enter al final</string>
+    <string name="history_title">Historial de escaneos</string>
+    <string name="history_empty">Aún no hay códigos escaneados.\nApunta la cámara hacia un código EAN-13, EAN-8, UPC-A o Code 128.</string>
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_connected">Conectado: %1$s</string>
+    <string name="status_registering">Registrando perfil HID…</string>
+    <string name="status_ready">Listo para emparejar o conectar</string>
+    <string name="status_bt_off">Bluetooth desactivado</string>
+    <string name="status_unsupported">Este dispositivo no soporta Bluetooth HID</string>
+    <string name="scanner_prompt">Enfoca un código de barras (EAN-13, EAN-8, UPC-A, Code 128)</string>
+</resources>
