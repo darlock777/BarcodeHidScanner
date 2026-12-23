@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#00897B</color>
+    <color name="bg_screen">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="status_ok">#2E7D32</color>
+    <color name="status_warn">#ED6C02</color>
+    <color name="status_off">#C62828</color>
+    <color name="divider">#E5E7EB</color>
+</resources>
